@@ -11,7 +11,21 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 
 ## 🧾 Program
 Add code here
-
+```
+x=(2,8,'nest','plant')
+if 'n' in x:
+  print("'n' is present ")
+else:
+  print("'n' is not present")
+if '8' in x:
+  print("'8' is present")
+else:
+  print("'8' is not present")
+```
 ## Output
-
+```
+'n' is present
+'8' is present
+```
 ## Result
+Successfully executed the program
