@@ -15,6 +15,18 @@ To write a Python program that filters out and returns all elements from a list 
 
 ## 🧾 Program
 Add code here
+```
+import re
+l1=[]
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+for i in items:
+   if re.search(r"e", i):
+      pass
+   else:
+      l1.append(i)
+print("filtered list:",l1)
+```
 ## Output
-
+filtered list: ['goal', 'sit']
 ## Result
+Successfully filtered out items using regex
